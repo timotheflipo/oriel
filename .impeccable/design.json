@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T07:07:14+00:00",
+  "title": "Design System: ORIEL",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papier",
+        "canonical": "#F1F1EE",
+        "oklch": "oklch(95.7% 0.004 106)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#252524",
+          "#424240",
+          "#61615F",
+          "#828280",
+          "#A5A5A3",
+          "#C9C9C7",
+          "#EEEEED"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Papier ombré",
+        "canonical": "#E7E7E2",
+        "oklch": "oklch(92.7% 0.007 107)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#252523",
+          "#42423F",
+          "#61615E",
+          "#83837E",
+          "#A5A5A1",
+          "#C9C9C6",
+          "#EFEFEC"
+        ]
+      },
+      "paper-3": {
+        "role": "neutral",
+        "displayName": "Papier gris",
+        "canonical": "#DADAD3",
+        "oklch": "oklch(88.6% 0.009 107)",
+        "tonalRamp": [
+          "#0B0B09",
+          "#252522",
+          "#42423E",
+          "#62625C",
+          "#83837C",
+          "#A5A5A0",
+          "#C9C9C4",
+          "#EFEFEA"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Encre",
+        "canonical": "#17181A",
+        "oklch": "oklch(20.9% 0.004 264)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242526",
+          "#414244",
+          "#606163",
+          "#818285",
+          "#A4A5A7",
+          "#C8C9CB",
+          "#EDEEF0"
+        ]
+      },
+      "ink-raised": {
+        "role": "neutral",
+        "displayName": "Encre relevée",
+        "canonical": "#2C2D30",
+        "oklch": "oklch(29.7% 0.006 271)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#818286",
+          "#A4A5A8",
+          "#C8C9CC",
+          "#EDEEF1"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Encre seconde",
+        "canonical": "#45464A",
+        "oklch": "oklch(39.5% 0.007 275)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#242527",
+          "#414245",
+          "#606165",
+          "#818286",
+          "#A4A5A9",
+          "#C8C9CC",
+          "#EDEEF1"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Encre tierce",
+        "canonical": "#64655E",
+        "oklch": "oklch(50.4% 0.011 113)",
+        "tonalRamp": [
+          "#0B0B09",
+          "#252522",
+          "#42423E",
+          "#61625C",
+          "#82837C",
+          "#A5A69F",
+          "#C9CAC4",
+          "#EEEFEA"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Filet",
+        "canonical": "#CCCCC5",
+        "oklch": "oklch(84.3% 0.010 107)",
+        "tonalRamp": [
+          "#0B0B09",
+          "#252522",
+          "#42423E",
+          "#62625C",
+          "#83837C",
+          "#A5A5A0",
+          "#C9C9C4",
+          "#EFEFEA"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Filet appuyé",
+        "canonical": "#A9A9A2",
+        "oklch": "oklch(73.3% 0.010 107)",
+        "tonalRamp": [
+          "#0B0B09",
+          "#252522",
+          "#42423E",
+          "#62625C",
+          "#83837C",
+          "#A5A59F",
+          "#C9C9C4",
+          "#EFEFEA"
+        ]
+      },
+      "copper": {
+        "role": "primary",
+        "displayName": "Cuivre de baie",
+        "canonical": "#B7792F",
+        "oklch": "oklch(62.8% 0.117 67)",
+        "tonalRamp": [
+          "#1A0500",
+          "#3B1C00",
+          "#603700",
+          "#875410",
+          "#B07329",
+          "#CF995E",
+          "#EFBF8E",
+          "#FFE6BE"
+        ]
+      },
+      "copper-ink": {
+        "role": "primary",
+        "displayName": "Cuivre encre",
+        "canonical": "#87531A",
+        "oklch": "oklch(49.1% 0.098 64)",
+        "tonalRamp": [
+          "#180600",
+          "#391D00",
+          "#5D3912",
+          "#835628",
+          "#AB7540",
+          "#CB9A6D",
+          "#EBC099",
+          "#FFE7C7"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Nuit",
+        "canonical": "#141517",
+        "oklch": "oklch(19.5% 0.004 264)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242526",
+          "#414244",
+          "#606163",
+          "#818285",
+          "#A4A5A7",
+          "#C8C9CB",
+          "#EDEEF0"
+        ]
+      },
+      "night-rule": {
+        "role": "neutral",
+        "displayName": "Filet de nuit",
+        "canonical": "#2D2E32",
+        "oklch": "oklch(30.2% 0.007 275)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#242527",
+          "#414245",
+          "#606165",
+          "#818287",
+          "#A4A5A9",
+          "#C8C9CD",
+          "#EDEEF1"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Encre de nuit",
+        "canonical": "#ECECE7",
+        "oklch": "oklch(94.2% 0.007 107)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#252523",
+          "#42423F",
+          "#61615E",
+          "#83837E",
+          "#A5A5A1",
+          "#C9C9C6",
+          "#EFEFEC"
+        ]
+      },
+      "night-ink-2": {
+        "role": "neutral",
+        "displayName": "Encre de nuit seconde",
+        "canonical": "#A6A7A0",
+        "oklch": "oklch(72.6% 0.010 113)",
+        "tonalRamp": [
+          "#0B0B09",
+          "#252522",
+          "#42423E",
+          "#61625C",
+          "#82837C",
+          "#A5A6A0",
+          "#C9CAC4",
+          "#EEEFEA"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Titre de chaque page."
+      },
+      "display-house": {
+        "displayName": "Display maison",
+        "purpose": "Nom de la maison en tête de sa page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titres de section."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Titres d'articles et de blocs."
+      },
+      "register-name": {
+        "displayName": "Nom au registre",
+        "purpose": "Nom des maisons dans les lignes du registre ; 580 sur la ligne active."
+      },
+      "lede": {
+        "displayName": "Chapeau",
+        "purpose": "La phrase sous un titre, en encre seconde."
+      },
+      "body": {
+        "displayName": "Texte",
+        "purpose": "Texte courant, 68 ch au plus, chiffres alignés proportionnels."
+      },
+      "button": {
+        "displayName": "Bouton",
+        "purpose": "Libellés de boutons."
+      },
+      "label": {
+        "displayName": "Étiquette",
+        "purpose": "En-têtes de colonnes, intitulés de données, mentions de démonstration."
+      },
+      "wordmark": {
+        "displayName": "Mot-symbole",
+        "purpose": "ORIEL dans l'en-tête et le pied de page."
+      }
+    },
+    "shadows": [
+      {
+        "name": "halo-point-annotation",
+        "value": "0 0 0 0.5px rgba(23, 24, 26, 0.35), 0 1px 3px rgba(0, 0, 0, 0.3)",
+        "purpose": "Garde le point d'annotation lisible sur la neige comme sur la roche."
+      },
+      {
+        "name": "halo-filet-annotation",
+        "value": "0 0 2px rgba(0, 0, 0, 0.45)",
+        "purpose": "Garde le filet d'un pixel visible sur un ciel clair."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Entrées, survols, ouverture de la baie."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Rideau de la baie quand la maison change."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "Menu mobile."
+      },
+      {
+        "name": "rideau-baie",
+        "value": "640ms",
+        "purpose": "Changement de maison dans la baie (clip-path de haut en bas)."
+      },
+      {
+        "name": "intention-survol",
+        "value": "90ms",
+        "purpose": "Délai avant qu'un survol de ligne change la baie."
+      },
+      {
+        "name": "ouverture-baie",
+        "value": "900ms",
+        "purpose": "Ouverture du cadre au premier chargement."
+      },
+      {
+        "name": "pose-photo",
+        "value": "1400ms",
+        "purpose": "La photo se pose (échelle 1,045 vers 1) au premier chargement."
+      },
+      {
+        "name": "annotations",
+        "value": "360ms, délai 420ms",
+        "purpose": "Apparition des annotations ; les filets se tracent en 400 ms à partir de 460 ms."
+      },
+      {
+        "name": "cascade-registre",
+        "value": "480ms, pas de 35ms",
+        "purpose": "Entrée des six lignes du registre."
+      },
+      {
+        "name": "survol",
+        "value": "160ms",
+        "purpose": "Couleurs des boutons et liens."
+      },
+      {
+        "name": "appui",
+        "value": "scale(0.97)",
+        "purpose": "Bouton à l'appui (0.94 pour les boutons de quantité)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "large",
+        "value": "1279px"
+      },
+      {
+        "name": "tablette",
+        "value": "1023px"
+      },
+      {
+        "name": "menu",
+        "value": "860px"
+      },
+      {
+        "name": "mobile",
+        "value": "767px"
+      },
+      {
+        "name": "étroit",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton plein",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "L'action principale : réserver, continuer, confirmer.",
+      "html": "<button class=\"ds-btn\">Réserver Giau</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #17181A; border-radius: 0; background: #17181A; color: #F1F1EE; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 0.875rem; font-weight: 540; font-stretch: 112%; letter-spacing: 0.015em; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease, transform 160ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-btn:hover { background: #2C2D30; border-color: #2C2D30; } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 2px solid #17181A; outline-offset: 3px; }"
+    },
+    {
+      "name": "Bouton filet",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Réserver dans l'en-tête ; se remplit d'encre au survol.",
+      "html": "<button class=\"ds-btn-o\">Réserver</button>",
+      "css": ".ds-btn-o { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border: 1px solid #17181A; border-radius: 0; background: transparent; color: #17181A; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 0.875rem; font-weight: 540; font-stretch: 112%; letter-spacing: 0.015em; cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 160ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-btn-o:hover { background: #17181A; color: #F1F1EE; } .ds-btn-o:active { transform: scale(0.97); } .ds-btn-o:focus-visible { outline: 2px solid #17181A; outline-offset: 3px; }"
+    },
+    {
+      "name": "Lien flèche",
+      "kind": "custom",
+      "refersTo": "link-arrow",
+      "description": "L'action secondaire, à côté d'un bouton plein.",
+      "html": "<a class=\"ds-link\" href=\"#\"><span>Voir la maison</span><svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a>",
+      "css": ".ds-link { display: inline-flex; align-items: center; gap: 10px; padding-block: 10px; color: #17181A; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 0.9375rem; font-weight: 500; text-decoration: none; } .ds-link span { border-bottom: 1px solid currentColor; padding-bottom: 1px; } .ds-link svg { transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-link:hover svg { transform: translateX(3px); } .ds-link:focus-visible { outline: 2px solid #17181A; outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Mot-symbole et liens ; un filet se trace sous le lien survolé et reste sous la page en cours.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-word\">ORIEL</span><a href=\"#\" aria-current=\"page\">Maisons</a><a href=\"#\">Expériences</a><a href=\"#\">Journal</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 28px; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; } .ds-word { margin-right: auto; font-size: 1rem; font-weight: 580; font-stretch: 125%; letter-spacing: 0.34em; color: #17181A; } .ds-nav a { position: relative; padding-block: 10px; font-size: 0.875rem; font-weight: 460; color: #45464A; text-decoration: none; transition: color 160ms ease; } .ds-nav a::after { content: \"\"; position: absolute; left: 0; right: 0; bottom: 4px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 260ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-nav a:hover, .ds-nav a[aria-current=\"page\"] { color: #17181A; } .ds-nav a:hover::after, .ds-nav a[aria-current=\"page\"]::after { transform: scaleX(1); } .ds-nav a:focus-visible { outline: 2px solid #17181A; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ligne de registre",
+      "kind": "custom",
+      "refersTo": "register-row",
+      "description": "Une maison en une ligne exacte ; la ligne active prend un filet d'encre.",
+      "html": "<a class=\"ds-row\" href=\"#\" aria-current=\"true\"><span class=\"ds-row-name\">Calafate</span><span class=\"ds-row-land\">Glacier, Patagonie</span><span>248° OSO</span><span>18 h 30</span><span class=\"ds-row-state\"><i></i>Soleil dans la baie</span></a>",
+      "css": ".ds-row { display: grid; grid-template-columns: 7rem minmax(0, 1fr) 5rem 4.5rem 10rem; gap: 12px; align-items: baseline; padding: 15px 0 14px; border-bottom: 1px solid #CCCCC5; color: #17181A; text-decoration: none; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 0.9375rem; font-variant-numeric: lining-nums proportional-nums; } .ds-row[aria-current=\"true\"] { border-bottom-color: #17181A; } .ds-row-name { font-size: 1.25rem; font-weight: 400; font-stretch: 108%; letter-spacing: -0.01em; } .ds-row[aria-current=\"true\"] .ds-row-name { font-weight: 580; } .ds-row-land { color: #45464A; } .ds-row-state { display: inline-flex; align-items: center; gap: 8px; font-size: 0.875rem; } .ds-row-state i { width: 8px; height: 8px; border-radius: 50%; background: #B7792F; } .ds-row:hover { border-bottom-color: #17181A; } .ds-row:focus-visible { outline: 2px solid #17181A; outline-offset: 3px; }"
+    },
+    {
+      "name": "Annotation de baie",
+      "kind": "custom",
+      "refersTo": "annotation-tag",
+      "description": "Point, filet et plaque de papier qui nomment ce que montre la photo.",
+      "html": "<div class=\"ds-annot-stage\"><div class=\"ds-annot\"><span class=\"ds-dot\"></span><span class=\"ds-plate\"><span class=\"ds-lab\">La paroi</span><span class=\"ds-val\">dolomie du Trias</span></span></div></div>",
+      "css": ".ds-annot-stage { position: relative; height: 120px; background: #6E6259; } .ds-annot { position: absolute; left: 20%; top: 50%; display: flex; align-items: center; transform: translate(-5px, -50%); font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; } .ds-dot { width: 10px; height: 10px; border: 1.5px solid #F1F1EE; border-radius: 50%; background: rgba(23, 24, 26, 0.28); box-shadow: 0 0 0 0.5px rgba(23, 24, 26, 0.35), 0 1px 3px rgba(0, 0, 0, 0.3); } .ds-plate { position: relative; display: flex; flex-direction: column; margin-left: 36px; padding: 5px 8px 4px; background: rgba(241, 241, 238, 0.94); color: #17181A; white-space: nowrap; } .ds-plate::before { content: \"\"; position: absolute; right: 100%; top: 50%; width: 32px; height: 1px; margin-right: 2px; background: #F1F1EE; box-shadow: 0 0 2px rgba(0, 0, 0, 0.45); } .ds-lab { font-size: 0.6875rem; font-weight: 620; font-stretch: 125%; letter-spacing: 0.09em; text-transform: uppercase; color: #45464A; } .ds-val { font-size: 0.8125rem; font-weight: 480; }"
+    },
+    {
+      "name": "Mention tarif fictif",
+      "kind": "chip",
+      "refersTo": "sample-mark",
+      "description": "Posée à côté de chaque prix inventé.",
+      "html": "<p class=\"ds-price\"><span class=\"ds-lab2\">Dès</span> 2 400 € la nuit <span class=\"ds-fict\">tarif fictif</span></p>",
+      "css": ".ds-price { margin: 0; color: #17181A; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 0.9375rem; font-variant-numeric: lining-nums proportional-nums; } .ds-lab2, .ds-fict { font-size: 0.6875rem; font-weight: 560; font-stretch: 125%; letter-spacing: 0.09em; text-transform: uppercase; color: #64655E; } .ds-fict { display: inline-block; margin-left: 8px; padding: 2px 5px 1px; border: 1px solid #A9A9A2; }"
+    },
+    {
+      "name": "Jours du calendrier",
+      "kind": "custom",
+      "refersTo": "calendar-day",
+      "description": "Libre, dans le séjour, choisi, réservé, haute saison.",
+      "html": "<div class=\"ds-days\"><button class=\"ds-day\">4</button><button class=\"ds-day\" data-sel>5</button><button class=\"ds-day\" data-in>6</button><button class=\"ds-day\" data-sel>7</button><button class=\"ds-day\" data-booked disabled>8</button><button class=\"ds-day\" data-peak>9</button></div>",
+      "css": ".ds-days { display: grid; grid-template-columns: repeat(6, 44px); gap: 2px; } .ds-day { position: relative; height: 44px; border: 0; border-radius: 0; background: transparent; color: #17181A; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 0.9375rem; font-variant-numeric: lining-nums proportional-nums; cursor: pointer; transition: background-color 120ms ease, color 120ms ease; } .ds-day:hover { background: #E7E7E2; box-shadow: inset 0 0 0 1px #17181A; } .ds-day[data-in] { background: #DADAD3; } .ds-day[data-sel] { background: #17181A; color: #F1F1EE; } .ds-day[data-booked] { color: #64655E; text-decoration: line-through; cursor: not-allowed; box-shadow: none; background: transparent; } .ds-day[data-peak]::after { content: \"\"; position: absolute; left: 50%; bottom: 7px; width: 3px; height: 3px; margin-left: -1.5px; border-radius: 50%; background: #45464A; } .ds-day:focus-visible { outline: 2px solid #17181A; outline-offset: -2px; }"
+    },
+    {
+      "name": "Quantité",
+      "kind": "input",
+      "refersTo": "stepper-button",
+      "description": "Voyageurs : boutons carrés de 44 px et valeur au centre.",
+      "html": "<div class=\"ds-step\"><span>Adultes</span><span class=\"ds-ctrl\"><button aria-label=\"Moins\">−</button><output>2</output><button aria-label=\"Plus\">+</button></span></div>",
+      "css": ".ds-step { display: flex; justify-content: space-between; align-items: center; padding: 14px 0 13px; border-bottom: 1px solid #CCCCC5; font-family: \"Mona Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif; font-size: 1.0625rem; font-weight: 440; color: #17181A; } .ds-ctrl { display: flex; align-items: center; gap: 4px; } .ds-ctrl button { width: 44px; height: 44px; border: 1px solid #A9A9A2; border-radius: 0; background: transparent; font: inherit; color: #17181A; cursor: pointer; transition: border-color 160ms ease, transform 160ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-ctrl button:hover { border-color: #17181A; } .ds-ctrl button:active { transform: scale(0.94); } .ds-ctrl button:focus-visible { outline: 2px solid #17181A; outline-offset: 3px; } .ds-ctrl output { min-width: 2.5ch; text-align: center; font-variant-numeric: lining-nums proportional-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Le Registre",
+    "overview": "ORIEL se présente comme un registre tenu avec soin : chaque maison est une ligne exacte (nom, paysage, cap de la baie, heure locale, état du soleil), et une seule fenêtre montre la maison choisie. La précision tient lieu de luxe. Le système ne cherche pas à impressionner par la surface ; il donne des chiffres vérifiables (heures de soleil calculées, météo en direct, coordonnées) et laisse les photographies porter l'émotion.\n\nLa densité est celle d'un document technique bien composé : beaucoup de papier, des filets fins au lieu de boîtes, une seule couleur d'accent qui ne sert qu'à la lumière. La typographie est une seule famille à largeur variable, légère et large dans les titres, serrée et lisible dans le texte, étendue et espacée dans les étiquettes. Les mouvements sont rares et mesurés : un rideau qui descend sur la baie, un moment d'ouverture au chargement, des survols presque imperceptibles.\n\nRefusé dès la direction : la vidéo plein écran, la grille de cartes de destinations, le titre serif centré.",
+    "keyCharacteristics": [
+      "Papier gris froid et encre presque noire ; aucun dégradé décoratif.",
+      "Filets de registre (1 px) à la place des cartes et des ombres.",
+      "Le cuivre marque la lumière et rien d'autre.",
+      "Mona Sans à largeur variable, de 103 % (titres courants) à 125 % (étiquettes).",
+      "Photographies réelles encadrées comme une baie, annotées par des étiquettes de papier.",
+      "Angles droits partout, sauf les points (soleil, radios, annotations)."
+    ],
+    "rules": [
+      {
+        "name": "The Copper Is Light Rule",
+        "body": "Le cuivre ne marque que la lumière du soleil (dans la baie, maintenant, aux heures de lumière). Une saison, un prix, un état de réservation ou un bouton ne prennent jamais le cuivre.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper And Ink Rule",
+        "body": "Les surfaces sont du papier ou de la nuit, rien entre les deux. Pas de carte colorée, pas de fond teinté pour « mettre en valeur ».",
+        "section": "colors"
+      },
+      {
+        "name": "The Proportional Figures Rule",
+        "body": "Les chiffres sont alignés et proportionnels (`lnum`, `pnum`). Le jeu tabulaire de Mona Sans est monospace avec un zéro barré : il donne un air de terminal que le registre refuse. L'alignement des colonnes vient de la grille, pas de la chasse fixe.",
+        "section": "typography"
+      },
+      {
+        "name": "The Light Display Rule",
+        "body": "Plus un titre est grand, plus il est léger et large. Un titre de page n'est jamais en gras.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rule Not Shadow Rule",
+        "body": "Pour séparer deux choses, on trace un filet. Une ombre n'apparaît que pour garder un repère lisible sur une photographie.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** séparer les éléments par des filets d'un pixel (rule) et réserver le filet d'encre aux têtes de liste et à la ligne active.",
+      "**Do** réserver le cuivre (#B7792F) à la lumière du soleil, et utiliser le cuivre encre (#87531A) quand cette lumière s'écrit en texte.",
+      "**Do** écrire les chiffres en alignés proportionnels et aligner les colonnes par la grille.",
+      "**Do** garder les angles droits (0 px) sur tout ce qui n'est pas un point.",
+      "**Do** encadrer les photographies réelles avec un point focal déclaré, et nommer ce qu'elles montrent par une annotation quand c'est une baie.",
+      "**Do** marquer chaque prix inventé d'une mention visible « tarif fictif ».",
+      "**Do** limiter les mouvements aux transitions qui expliquent quelque chose (le rideau de la baie, le tracé du filet), avec une version en fondu court quand le mouvement est réduit."
+    ],
+    "donts": [
+      "**Don't** utiliser le cuivre pour une saison, un prix, un état ou un bouton.",
+      "**Don't** poser une ombre portée sur une surface ; la seule ombre admise est le halo de lisibilité d'une annotation sur photo.",
+      "**Don't** construire une page en grille de cartes de destinations, ni ouvrir sur une vidéo plein écran, ni centrer un titre serif.",
+      "**Don't** placer une petite étiquette au-dessus d'un titre : les dates et métadonnées vont sous le titre et son chapeau.",
+      "**Don't** utiliser le jeu de chiffres tabulaires de Mona Sans (monospace, zéro barré).",
+      "**Don't** arrondir les boutons, les cadres ou les étiquettes."
+    ]
+  }
+}
